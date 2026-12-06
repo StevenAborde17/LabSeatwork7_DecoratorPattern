@@ -22,6 +22,6 @@ public class Brewtiful {
 
         // Order 6: Black Coffee with Double Caramel Syrup
         Coffee coffeeWithDoubleCaramel = new CaramelSyrup(new CaramelSyrup(new BlackCoffee()));
-        System.out.println("Order 5: " + coffeeWithDoubleCaramel.getDescription() + " | Cost: " + String.format("%.2f", coffeeWithDoubleCaramel.getCost()));
+        System.out.println("Order 6: " + coffeeWithDoubleCaramel.getDescription() + " | Cost: " + String.format("%.2f", coffeeWithDoubleCaramel.getCost()));
     }
 }
