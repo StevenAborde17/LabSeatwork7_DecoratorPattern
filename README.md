@@ -12,4 +12,4 @@ Combinability: Customers should be able to combine multiple additions (e.g., an 
 Interface Consistency: All components (basic coffee and additions) should share a common interface so that additions can wrap other additions or the base coffee.
 
 # UML Diagram:
-<img width="1027" height="650" alt="image" src="https://github.com/user-attachments/assets/d796dc81-7672-4952-95f4-b06016b7abdf" />
+<img width="1012" height="648" alt="image" src="https://github.com/user-attachments/assets/4ed17007-451b-4fee-abaf-9e0048a9e30a" />
