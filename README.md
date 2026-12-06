@@ -11,4 +11,8 @@ Key Requirements
 <img width="1012" height="648" alt="image" src="https://github.com/user-attachments/assets/4ed17007-451b-4fee-abaf-9e0048a9e30a" />
 
 # Output:
+<<<<<<< HEAD
 <img width="607" height="135" alt="image" src="https://github.com/user-attachments/assets/6256d6c9-87a9-494c-badc-a2784c6db513" />
+=======
+<img width="607" height="135" alt="image" src="https://github.com/user-attachments/assets/6256d6c9-87a9-494c-badc-a2784c6db513" />
+>>>>>>> f6fed00bf64e1f008ac4a4d804c979faa37a85f3
