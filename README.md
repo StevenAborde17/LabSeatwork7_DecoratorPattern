@@ -9,3 +9,6 @@ Key Requirements
 
 # UML Diagram:
 <img width="1012" height="648" alt="image" src="https://github.com/user-attachments/assets/4ed17007-451b-4fee-abaf-9e0048a9e30a" />
+
+# Output:
+<img width="607" height="135" alt="image" src="https://github.com/user-attachments/assets/6256d6c9-87a9-494c-badc-a2784c6db513" />
